@@ -1,0 +1,737 @@
+/* Main Container */
+.project-details-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+/* Back Button */
+.back-project-btn {
+    border: none;
+    background: transparent;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.back-project-btn:hover {
+    color: #1d4ed8;
+}
+
+/* Project Card */
+.project-details-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+/* Project Header */
+.project-header {
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.project-header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 18px;
+    color: #0f172a;
+}
+
+.project-header-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Status Badge */
+.status-badge {
+    border: none;
+    border-radius: 20px;
+    padding: 7px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: default;
+}
+
+.status-badge.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-badge.in-progress {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-badge.on-hold {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.status-badge.not-started {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+/* Team Avatars */
+.team-avatars {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.team-avatar {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #e2e8f0;
+    border-radius: 50%;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.team-avatar:hover {
+    transform: translateY(-3px);
+}
+
+/* Tabs */
+.project-tabs {
+    display: flex;
+    gap: 5px;
+    background: #f1f5f9;
+    padding: 5px;
+    border-radius: 10px;
+    width: fit-content;
+    margin: 24px 0;
+}
+
+.tab-btn {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+    color: #2563eb;
+}
+
+.tab-btn.active {
+    background: #ffffff;
+    color: #2563eb;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+/* Overview */
+.overview-section {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* Progress */
+.project-progress {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+    overflow: hidden;
+}
+
+.progress-track {
+    width: 100%;
+    max-width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.progress-fill {
+    height: 100%;
+    max-width: 100%;
+    background: #2563eb;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.progress-percentage {
+    display: block;
+    text-align: right;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+/* Team Members Section */
+.project-team-section h2,
+.tasks-section h2 {
+    font-size: 19px;
+    margin: 0 0 16px;
+    color: #0f172a;
+}
+
+.team-member-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.team-member-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: #475569;
+}
+
+/* Tasks */
+.tasks-section {
+    padding: 5px 0;
+}
+
+.tasks-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.task-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    background: #ffffff;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.task-card:hover {
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    transform: translateY(-2px);
+}
+
+.task-card h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+    color: #1e293b;
+}
+
+.task-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #64748b;
+}
+
+.task-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.task-status.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.task-status.in-progress {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.task-status.blocked {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.task-status.not-started {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+/* Not Found */
+.project-not-found {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .project-details-container {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    .project-details-card {
+        padding: 18px;
+    }
+
+    .project-header h1 {
+        font-size: 21px;
+    }
+
+    .project-header-info {
+        gap: 12px;
+    }
+
+    .project-tabs {
+        width: 100%;
+    }
+
+    .tab-btn {
+        flex: 1;
+        padding: 10px;
+    }
+
+    .tasks-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Overview Layout */
+.overview-section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Common Overview Card */
+.overview-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.overview-card h3 {
+    margin: 8px 0 0;
+    color: #1e293b;
+    font-size: 16px;
+}
+
+.overview-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.overview-card>span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Summary Grid */
+.project-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+}
+
+/* Priority */
+.priority-badge {
+    display: inline-block;
+    width: fit-content;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px !important;
+}
+
+.priority-badge.low {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.priority-badge.medium {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.priority-badge.high {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.priority-badge.critical {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Progress Header */
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.progress-header h3 {
+    margin: 0 0 16px;
+}
+
+.progress-header span {
+    color: #2563eb;
+    font-weight: 700;
+}
+
+/* Team Member Cards */
+.team-member-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.team-member-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    color: #334155;
+    font-size: 13px;
+}
+
+.team-member-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 12px;
+    color: #334155;
+    flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .project-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .project-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .overview-card {
+        padding: 16px;
+    }
+}
+
+/* Two-column layout */
+.overview-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.5fr;
+    gap: 22px;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Both sections */
+.general-info-section,
+.project-overview-section {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Section heading */
+.section-heading {
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.section-heading h2 {
+    font-size: 17px;
+    margin: 0 0 6px;
+    color: #1e293b;
+}
+
+.section-heading p {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* General information */
+.general-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.info-item span {
+    display: block;
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 7px;
+}
+
+.info-item h3 {
+    font-size: 14px;
+    color: #1e293b;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Description */
+.overview-description {
+    margin-bottom: 25px;
+}
+
+.overview-description h3,
+.project-team-section h3 {
+    font-size: 15px;
+    color: #334155;
+    margin: 0 0 12px;
+}
+
+.overview-description p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #64748b;
+    margin: 0;
+}
+
+/* Progress */
+.project-progress {
+    background: #f8fafc;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.progress-header h3 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.progress-header span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+/* Team */
+.team-member-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.team-member-card {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+.team-member-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .overview-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.Tasks-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.task-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 5px rgba(15, 23, 42, 0.04);
+    min-width: 0;
+}
+
+.task-card:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 5px 15px rgba(15, 23, 42, 0.08);
+    transform: translateY(-2px);
+}
+
+.task-card-header,
+.task-card-details,
+.task-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-id {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.task-card-content h3 {
+    font-size: 16px;
+    color: #1e293b;
+    margin: 0 0 8px;
+}
+
+.task-card-content p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #64748b;
+    margin: 0;
+}
+
+.task-card-details>div,
+.task-card-footer>div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.task-card-details label,
+.task-card-footer label {
+    font-size: 11px;
+    color: #94a3b8;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.task-card-details span,
+.task-card-footer span {
+    font-size: 13px;
+    color: #334155;
+    overflow-wrap: anywhere;
+}
+
+.task-card-footer {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 14px;
+}
+
+.task-status,
+.task-priority {
+    display: inline-block;
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.task-status.in-progress {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.task-status.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.task-status.not-started {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.task-status.blocked {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.task-priority.low {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.task-priority.medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.task-priority.high {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.task-priority.critical {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    .Tasks-list {
+        grid-template-columns: 1fr;
+    }
+}

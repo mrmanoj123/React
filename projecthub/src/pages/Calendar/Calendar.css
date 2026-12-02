@@ -1,0 +1,28 @@
+.meeting-item {
+    list-style: none;
+    margin: 6px 0;
+}
+
+.meeting-button {
+    width: 100%;
+    padding: 9px 10px;
+    border: none;
+    border-left: 4px solid #7654d6;
+    border-radius: 7px;
+    background: linear-gradient(110deg, #eee9ff, #f8f6ff);
+    color: #5839a5;
+    font-size: 11px;
+    font-weight: 650;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 5px rgba(80, 50, 140, 0.06);
+}
+
+.meeting-button:hover {
+    background: #7654d6;
+    color: #ffffff;
+    border-left-color: #40228f;
+    transform: translateX(3px);
+    box-shadow: 0 4px 10px rgba(80, 50, 140, 0.18);
+}

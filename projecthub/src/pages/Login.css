@@ -1,0 +1,116 @@
+.login-container {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.login-brand {
+    background: #17243A;
+    padding: 28px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.login-brand h1 {
+    margin: 0;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.login-brand p {
+    margin: 8px 0 0;
+    color: #CBD5E1;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.login-content {
+    padding: 35px 30px;
+}
+
+.login-content h2 {
+    text-align: center;
+    color: #17243A;
+    font-size: 25px;
+    margin: 0 0 8px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #64748B;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.login-content label {
+    display: block;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.login-content input {
+    width: 100%;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.login-content input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.login-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 7px;
+    background: #2563EB;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.login-button:hover:not(:disabled) {
+    background: #1D4ED8;
+}
+
+.login-button:disabled {
+    background: #94A3B8;
+    cursor: not-allowed;
+}
+
+.login-footer {
+    text-align: center;
+    color: #94A3B8;
+    font-size: 11px;
+    padding: 0 10px 20px;
+}
+
+.error-message {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 6px;
+    text-align: left;
+}

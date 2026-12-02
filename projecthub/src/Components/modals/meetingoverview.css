@@ -1,0 +1,53 @@
+.meeting-overview {
+    width: 100%;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+}
+
+.meeting-overview h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    line-height: 1.4;
+}
+
+.meeting-overview>p {
+    margin: 0 0 22px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.meeting-overview>div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 13px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.meeting-overview>div:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.meeting-overview label {
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.meeting-overview span {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
